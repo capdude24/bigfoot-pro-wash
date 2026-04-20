@@ -1,0 +1,1291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bigfoot Pro-Wash LLC | Pressure Washing in Medford, Oregon</title>
+  <meta name="description" content="Bigfoot Pro-Wash LLC provides house washing, concrete cleaning, patio cleaning, deck cleaning, and commercial pressure washing in Medford, Oregon and nearby communities." />
+  <style>
+    :root {
+      --navy: #06243b;
+      --deep-navy: #031827;
+      --blue: #0da8df;
+      --blue-dark: #0876ad;
+      --green: #62bf2f;
+      --green-dark: #2d7f2d;
+      --mist: #eef9fc;
+      --foam: #f8fdff;
+      --line: #d7e9ef;
+      --ink: #102636;
+      --muted: #577082;
+      --white: #ffffff;
+      --shadow: 0 22px 60px rgba(3, 24, 39, 0.16);
+      --radius: 8px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: var(--ink);
+      background: var(--foam);
+      line-height: 1.6;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .page {
+      overflow: hidden;
+      background:
+        linear-gradient(180deg, rgba(13, 168, 223, 0.08), rgba(248, 253, 255, 0) 440px),
+        var(--foam);
+    }
+
+    .shell {
+      width: min(1160px, calc(100% - 40px));
+      margin: 0 auto;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      margin: 0 0 16px;
+      color: var(--blue-dark);
+      font-size: 0.78rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0;
+    }
+
+    .eyebrow::before {
+      content: "";
+      width: 34px;
+      height: 3px;
+      background: var(--green);
+      border-radius: 3px;
+    }
+
+    h1,
+    h2,
+    h3,
+    p {
+      margin-top: 0;
+    }
+
+    h1 {
+      max-width: 760px;
+      margin-bottom: 22px;
+      color: var(--white);
+      font-size: 4.95rem;
+      line-height: 0.98;
+      letter-spacing: 0;
+    }
+
+    h2 {
+      margin-bottom: 16px;
+      color: var(--navy);
+      font-size: 3.35rem;
+      line-height: 1.03;
+      letter-spacing: 0;
+    }
+
+    h3 {
+      margin-bottom: 10px;
+      color: var(--navy);
+      font-size: 1.22rem;
+      line-height: 1.2;
+      letter-spacing: 0;
+    }
+
+    .section-copy {
+      max-width: 680px;
+      color: var(--muted);
+      font-size: 1.06rem;
+    }
+
+    .btn {
+      display: inline-flex;
+      min-height: 52px;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 14px 22px;
+      border: 2px solid transparent;
+      border-radius: var(--radius);
+      font-weight: 850;
+      transition: transform 180ms ease, box-shadow 180ms ease, background 180ms ease, border-color 180ms ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+    }
+
+    .btn-primary {
+      color: var(--deep-navy);
+      background: var(--green);
+      box-shadow: 0 16px 34px rgba(98, 191, 47, 0.28);
+    }
+
+    .btn-primary:hover {
+      background: #73d43a;
+    }
+
+    .btn-secondary {
+      color: var(--white);
+      border-color: rgba(255, 255, 255, 0.34);
+      background: rgba(255, 255, 255, 0.08);
+    }
+
+    .btn-secondary:hover {
+      border-color: rgba(255, 255, 255, 0.7);
+      background: rgba(255, 255, 255, 0.14);
+    }
+
+    .topbar {
+      position: absolute;
+      z-index: 5;
+      top: 0;
+      left: 0;
+      width: 100%;
+      padding: 22px 0;
+      color: var(--white);
+    }
+
+    .nav {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 22px;
+      min-height: 78px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      flex: 1;
+      min-width: 0;
+      font-weight: 900;
+    }
+
+    .nav-logo-center {
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      transform: translate(-50%, -50%);
+      z-index: 2;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: transparent;
+      border: none;
+      box-shadow: none;
+    }
+
+    .nav-logo-center img {
+      width: auto;
+      height: 74px;
+      object-fit: contain;
+      background: transparent;
+      border: none;
+      box-shadow: none;
+      filter: none;
+    }
+
+    .brand-text {
+      display: grid;
+      line-height: 1.05;
+    }
+
+    .brand-text span:first-child {
+      font-size: 1.02rem;
+    }
+
+    .brand-text span:last-child {
+      color: #b9f2ff;
+      font-size: 0.78rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 22px;
+      flex: 1;
+      color: rgba(255, 255, 255, 0.86);
+      font-size: 0.92rem;
+      font-weight: 750;
+    }
+
+    .nav-links a:hover {
+      color: var(--white);
+    }
+
+    .hero {
+      position: relative;
+      min-height: 720px;
+      padding: 152px 0 92px;
+      color: var(--white);
+      background-color: var(--deep-navy);
+      background-image: url("yellow coat 1.png");
+      background-size: 100% auto;
+      background-position: center top;
+      background-repeat: no-repeat;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.4);
+      pointer-events: none;
+    }
+
+    .hero::after {
+      content: none;
+      position: absolute;
+      right: -180px;
+      bottom: -190px;
+      width: 620px;
+      height: 620px;
+      border: 68px solid rgba(98, 191, 47, 0.16);
+      border-radius: 50%;
+      pointer-events: none;
+    }
+
+    .hero-grid {
+      position: relative;
+      z-index: 2;
+      display: grid;
+      place-items: center;
+      text-align: center;
+    }
+
+    .hero-copy {
+      max-width: 840px;
+    }
+
+    .hero-copy h1 {
+      text-shadow: 0 14px 34px rgba(0, 0, 0, 0.28);
+    }
+
+    .hero .eyebrow {
+      color: #9eeeff;
+      justify-content: center;
+    }
+
+    .hero .eyebrow::before {
+      background: var(--green);
+    }
+
+    .hero-subhead {
+      max-width: 700px;
+      margin-right: auto;
+      margin-bottom: 30px;
+      margin-left: auto;
+      color: rgba(255, 255, 255, 0.9);
+      font-size: 1.2rem;
+    }
+
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 14px;
+      margin-bottom: 36px;
+    }
+
+    .hero-points {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+      max-width: 720px;
+      margin: 0 auto;
+    }
+
+    .hero-point {
+      min-height: 86px;
+      padding: 16px;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: var(--radius);
+      background: rgba(3, 24, 39, 0.34);
+      backdrop-filter: blur(10px);
+    }
+
+    .hero-point strong {
+      display: block;
+      color: var(--white);
+      font-size: 1.02rem;
+    }
+
+    .hero-point span {
+      display: block;
+      color: rgba(255, 255, 255, 0.72);
+      font-size: 0.9rem;
+    }
+
+    section {
+      padding: 86px 0;
+    }
+
+    .intro-band {
+      padding: 38px 0;
+      background: var(--white);
+      border-bottom: 1px solid var(--line);
+      box-shadow: 0 12px 30px rgba(3, 24, 39, 0.05);
+    }
+
+    .intro-grid {
+      display: grid;
+      grid-template-columns: 1.05fr 1fr 1fr;
+      gap: 18px;
+      align-items: stretch;
+    }
+
+    .intro-item {
+      padding: 22px;
+      border-left: 4px solid var(--blue);
+      background: var(--foam);
+      border-radius: var(--radius);
+    }
+
+    .intro-item:first-child {
+      border-left-color: var(--green);
+    }
+
+    .intro-item strong {
+      display: block;
+      margin-bottom: 6px;
+      color: var(--navy);
+      font-size: 1.03rem;
+    }
+
+    .intro-item p {
+      margin-bottom: 0;
+      color: var(--muted);
+      font-size: 0.96rem;
+    }
+
+    .services {
+      background:
+        linear-gradient(180deg, var(--foam), var(--mist));
+    }
+
+    .section-head {
+      display: flex;
+      align-items: end;
+      justify-content: space-between;
+      gap: 28px;
+      margin-bottom: 36px;
+    }
+
+    .service-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .service-card {
+      min-height: 282px;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--white);
+      box-shadow: 0 18px 44px rgba(3, 24, 39, 0.08);
+    }
+
+    .service-img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-top-left-radius: var(--radius);
+      border-top-right-radius: var(--radius);
+    }
+
+    .service-card-body {
+      display: grid;
+      min-height: 244px;
+      align-content: start;
+      padding: 18px 24px 24px;
+    }
+
+    .service-icon {
+      display: grid;
+      width: 56px;
+      height: 56px;
+      place-items: center;
+      margin-bottom: 22px;
+      border-radius: var(--radius);
+      color: var(--white);
+      background: linear-gradient(135deg, var(--blue), var(--green));
+      font-size: 1.28rem;
+      font-weight: 950;
+      box-shadow: 0 14px 28px rgba(13, 168, 223, 0.18);
+    }
+
+    .service-card p {
+      margin-bottom: 0;
+      color: var(--muted);
+      font-size: 0.96rem;
+    }
+
+    .choose {
+      background: var(--white);
+    }
+
+    .choose-grid {
+      display: grid;
+      grid-template-columns: 0.95fr 1.05fr;
+      gap: 56px;
+      align-items: center;
+    }
+
+    .brand-stack {
+      display: grid;
+      align-items: center;
+      min-height: 520px;
+    }
+
+    .brand-logo-large {
+      display: grid;
+      place-items: center;
+      width: 100%;
+      min-height: 500px;
+      padding: 44px;
+      border-radius: var(--radius);
+      background:
+        linear-gradient(145deg, rgba(13, 168, 223, 0.15), rgba(98, 191, 47, 0.12)),
+        var(--deep-navy);
+      box-shadow: var(--shadow);
+    }
+
+    .brand-logo-large img {
+      width: min(100%, 500px);
+      height: auto;
+      object-fit: contain;
+      filter: drop-shadow(0 10px 18px rgba(0, 0, 0, 0.2));
+    }
+
+    .check-list {
+      display: grid;
+      gap: 14px;
+      margin-top: 28px;
+    }
+
+    .check-item {
+      display: grid;
+      grid-template-columns: 42px 1fr;
+      gap: 14px;
+      align-items: start;
+      padding: 18px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--foam);
+    }
+
+    .check-icon {
+      display: grid;
+      width: 42px;
+      height: 42px;
+      place-items: center;
+      border-radius: var(--radius);
+      color: var(--deep-navy);
+      background: var(--green);
+      font-weight: 950;
+    }
+
+    .check-item p {
+      margin-bottom: 0;
+      color: var(--muted);
+    }
+
+    .results {
+      color: var(--white);
+      background:
+        linear-gradient(135deg, rgba(3, 24, 39, 0.98), rgba(6, 36, 59, 0.94));
+    }
+
+    .results h2,
+    .results h3 {
+      color: var(--white);
+    }
+
+    .results .section-copy,
+    .results p {
+      color: rgba(255, 255, 255, 0.76);
+    }
+
+    .results-layout {
+      max-width: 1040px;
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    .results-layout .eyebrow {
+      justify-content: center;
+    }
+
+    .results-layout .section-copy {
+      margin-right: auto;
+      margin-left: auto;
+    }
+
+    .result-strip {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+      margin-top: 38px;
+    }
+
+    .result-tile {
+      min-height: 190px;
+      padding: 28px;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: var(--radius);
+      background: rgba(255, 255, 255, 0.08);
+      text-align: left;
+    }
+
+    .result-tile strong {
+      display: block;
+      margin-bottom: 18px;
+      color: var(--green);
+      font-size: 2rem;
+      line-height: 1;
+    }
+
+    .trust {
+      background: var(--mist);
+    }
+
+    .testimonial-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+      margin-top: 34px;
+    }
+
+    .quote {
+      min-height: 236px;
+      padding: 24px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--white);
+      box-shadow: 0 16px 38px rgba(3, 24, 39, 0.07);
+    }
+
+    .stars {
+      margin-bottom: 14px;
+      color: var(--green-dark);
+      font-weight: 950;
+      letter-spacing: 0;
+    }
+
+    .quote p {
+      color: var(--ink);
+      font-size: 1.02rem;
+    }
+
+    .quote cite {
+      color: var(--muted);
+      font-style: normal;
+      font-weight: 800;
+    }
+
+    .area {
+      background: var(--white);
+    }
+
+    .area-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 36px;
+      align-items: stretch;
+    }
+
+    .area-panel {
+      padding: 34px;
+      border-radius: var(--radius);
+      color: var(--white);
+      background:
+        linear-gradient(135deg, rgba(6, 36, 59, 0.98), rgba(8, 118, 173, 0.9));
+      box-shadow: var(--shadow);
+    }
+
+    .area-panel h2 {
+      color: var(--white);
+    }
+
+    .area-panel p {
+      color: rgba(255, 255, 255, 0.82);
+    }
+
+    .location-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 24px;
+    }
+
+    .pill {
+      padding: 9px 12px;
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      border-radius: var(--radius);
+      background: rgba(255, 255, 255, 0.12);
+      color: var(--white);
+      font-size: 0.94rem;
+      font-weight: 800;
+    }
+
+    .faq-list {
+      display: grid;
+      gap: 12px;
+    }
+
+    details {
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--foam);
+    }
+
+    summary {
+      cursor: pointer;
+      padding: 18px 20px;
+      color: var(--navy);
+      font-weight: 900;
+    }
+
+    details p {
+      margin: 0;
+      padding: 0 20px 20px;
+      color: var(--muted);
+    }
+
+    .final-cta {
+      padding: 68px 0;
+      color: var(--white);
+      background:
+        linear-gradient(90deg, rgba(3, 24, 39, 0.98), rgba(6, 36, 59, 0.92));
+    }
+
+    .final-box {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 28px;
+      align-items: center;
+    }
+
+    .final-box h2 {
+      color: var(--white);
+    }
+
+    .final-box p {
+      max-width: 650px;
+      margin-bottom: 0;
+      color: rgba(255, 255, 255, 0.8);
+      font-size: 1.08rem;
+    }
+
+    .contact {
+      background: var(--foam);
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 0.84fr 1.16fr;
+      gap: 36px;
+      align-items: start;
+    }
+
+    .contact-card {
+      padding: 30px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--white);
+      box-shadow: 0 18px 46px rgba(3, 24, 39, 0.08);
+    }
+
+    .contact-method {
+      display: grid;
+      gap: 6px;
+      padding: 18px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .contact-method:last-child {
+      border-bottom: 0;
+    }
+
+    .contact-method strong {
+      color: var(--navy);
+    }
+
+    .contact-method a,
+    .contact-method span {
+      color: var(--muted);
+      font-weight: 750;
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+
+    .field {
+      display: grid;
+      gap: 7px;
+    }
+
+    .field.full {
+      grid-column: 1 / -1;
+    }
+
+    label {
+      color: var(--navy);
+      font-size: 0.9rem;
+      font-weight: 850;
+    }
+
+    input,
+    select,
+    textarea {
+      width: 100%;
+      min-height: 50px;
+      padding: 12px 14px;
+      border: 1px solid #c9dce4;
+      border-radius: var(--radius);
+      color: var(--ink);
+      background: var(--foam);
+      font: inherit;
+      outline: none;
+    }
+
+    textarea {
+      min-height: 130px;
+      resize: vertical;
+    }
+
+    input:focus,
+    select:focus,
+    textarea:focus {
+      border-color: var(--blue);
+      box-shadow: 0 0 0 4px rgba(13, 168, 223, 0.14);
+    }
+
+    .form-note {
+      margin: 14px 0 0;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    footer {
+      padding: 28px 0;
+      color: rgba(255, 255, 255, 0.72);
+      background: var(--deep-navy);
+    }
+
+    .footer-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .footer-logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      color: var(--white);
+      font-weight: 900;
+    }
+
+    .footer-logo img {
+      width: 54px;
+      height: 40px;
+      object-fit: contain;
+    }
+
+    @media (max-width: 980px) {
+      .nav-links {
+        display: none;
+      }
+
+      .nav-logo-center img {
+        height: 68px;
+      }
+
+      .hero {
+        min-height: auto;
+        padding-top: 122px;
+      }
+
+      .choose-grid,
+      .area-grid,
+      .contact-grid,
+      .final-box {
+        grid-template-columns: 1fr;
+      }
+
+      .intro-grid,
+      .service-grid,
+      .testimonial-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .section-head {
+        display: block;
+      }
+
+      h1 {
+        font-size: 3.7rem;
+      }
+
+      h2 {
+        font-size: 2.75rem;
+      }
+
+      .brand-stack {
+        min-height: 430px;
+      }
+
+      .brand-logo-large {
+        min-height: 430px;
+      }
+    }
+
+    @media (max-width: 680px) {
+      .shell {
+        width: min(100% - 28px, 1160px);
+      }
+
+      .topbar {
+        padding: 16px 0;
+      }
+
+      .nav {
+        min-height: 70px;
+      }
+
+      .brand-text {
+        display: none;
+      }
+
+      .nav-logo-center img {
+        height: 62px;
+      }
+
+      .hero {
+        padding: 112px 0 58px;
+      }
+
+      h1 {
+        font-size: 2.8rem;
+      }
+
+      h2 {
+        font-size: 2.2rem;
+      }
+
+      section {
+        padding: 62px 0;
+      }
+
+      .hero-subhead {
+        font-size: 1.06rem;
+      }
+
+      .cta-row,
+      .final-box .cta-row {
+        width: 100%;
+      }
+
+      .btn {
+        width: 100%;
+      }
+
+      .hero-points,
+      .intro-grid,
+      .service-grid,
+      .testimonial-grid,
+      .result-strip,
+      .form-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .brand-stack {
+        min-height: auto;
+      }
+
+      .brand-logo-large {
+        width: 100%;
+        min-height: 320px;
+        padding: 28px;
+      }
+
+      .area-panel,
+      .contact-card {
+        padding: 24px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="topbar" aria-label="Primary navigation">
+      <div class="shell nav">
+        <a class="brand" href="#top" aria-label="Bigfoot Pro-Wash LLC home">
+          <span class="brand-text">
+            <span>Bigfoot Pro-Wash LLC</span>
+            <span>Medford, Oregon</span>
+          </span>
+        </a>
+        <a class="nav-logo-center" href="#top" aria-label="Bigfoot Pro-Wash LLC home">
+          <img src="logo 2.png" alt="Bigfoot Pro-Wash logo" />
+        </a>
+        <nav class="nav-links" aria-label="Page sections">
+          <a href="#services">Services</a>
+          <a href="#results">Results</a>
+          <a href="#faq">FAQ</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="shell hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">Pressure washing in Medford, Oregon</p>
+            <h1 id="hero-title">Bring back the clean without the hassle.</h1>
+            <p class="hero-subhead">Bigfoot Pro-Wash LLC helps homeowners and local businesses remove grime, algae, buildup, and weather stains with careful exterior cleaning that makes curb appeal obvious fast.</p>
+            <div class="cta-row">
+              <a class="btn btn-primary" href="#contact">Get a Free Quote</a>
+              <a class="btn btn-secondary" href="tel:+15415550198">Call Now</a>
+            </div>
+            <div class="hero-points" aria-label="Service highlights">
+              <div class="hero-point">
+                <strong>Local crew</strong>
+                <span>Serving Medford and nearby communities.</span>
+              </div>
+              <div class="hero-point">
+                <strong>Clean finish</strong>
+                <span>Driveways, siding, patios, decks, and storefronts.</span>
+              </div>
+              <div class="hero-point">
+                <strong>Easy quotes</strong>
+                <span>Fast response and clear next steps.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="intro-band">
+        <div class="shell intro-grid">
+          <div class="intro-item">
+            <strong>Exterior cleaning that protects your property</strong>
+            <p>Remove buildup before it wears down surfaces, stains concrete, or makes a home look neglected.</p>
+          </div>
+          <div class="intro-item">
+            <strong>Residential and commercial</strong>
+            <p>One reliable contact for homes, rental properties, sidewalks, patios, storefronts, and small business exteriors.</p>
+          </div>
+          <div class="intro-item">
+            <strong>Built for Southern Oregon</strong>
+            <p>Practical cleaning for local weather, shade, dust, pollen, and seasonal grime around Medford.</p>
+          </div>
+        </div>
+      </div>
+
+      <section id="services" class="services" aria-labelledby="services-title">
+        <div class="shell">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow">Services</p>
+              <h2 id="services-title">The right wash for the surface.</h2>
+            </div>
+            <p class="section-copy">From soft house washing to tougher concrete cleaning, every job starts with the surface, the buildup, and the finish you want to see when the water clears.</p>
+          </div>
+
+          <div class="service-grid">
+            <article class="service-card">
+              <img src="HOUSE.jpg" alt="Clean house exterior after washing" class="service-img" />
+              <div class="service-card-body">
+                <span class="service-icon">HW</span>
+                <h3>House Washing</h3>
+                <p>Refresh siding, trim, gutters, and exterior surfaces with a careful wash that lifts dirt, mildew, and organic buildup.</p>
+              </div>
+            </article>
+            <article class="service-card">
+              <img src="DRIVEWAY.jpg" alt="Driveway and concrete pressure washing result" class="service-img" />
+              <div class="service-card-body">
+                <span class="service-icon">DC</span>
+                <h3>Driveway / Concrete Cleaning</h3>
+                <p>Cut through dark stains, tire marks, moss, and ground-in grime on driveways, walkways, steps, and pads.</p>
+              </div>
+            </article>
+            <article class="service-card">
+              <img src="DECK.jpg" alt="Patio and deck cleaning service result" class="service-img" />
+              <div class="service-card-body">
+                <span class="service-icon">PD</span>
+                <h3>Patio / Deck Cleaning</h3>
+                <p>Make outdoor spaces feel ready again with a surface-conscious clean for patios, decks, porches, and seating areas.</p>
+              </div>
+            </article>
+            <article class="service-card">
+              <img src="COMMERCIAL.jpg" alt="Commercial pressure washing for a business exterior" class="service-img" />
+              <div class="service-card-body">
+                <span class="service-icon">CP</span>
+                <h3>Commercial Pressure Washing</h3>
+                <p>Keep entrances, storefronts, sidewalks, and business exteriors clean, presentable, and easier to maintain.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="choose" aria-labelledby="choose-title">
+        <div class="shell choose-grid">
+          <div class="brand-stack">
+            <div class="brand-logo-large">
+              <img src="PRO-WASH 1.PNG" alt="Bigfoot Pro-Wash illustrated logo with pressure washer" />
+            </div>
+          </div>
+
+          <div>
+            <p class="eyebrow">Why choose us</p>
+            <h2 id="choose-title">A local pressure washing company that treats details like they matter.</h2>
+            <p class="section-copy">You want the property cleaner, not a messy appointment. Expect straightforward quoting, smart surface care, and a finished result that makes your home or business feel sharper from the street.</p>
+            <div class="check-list">
+              <div class="check-item">
+                <span class="check-icon">OK</span>
+                <div>
+                  <h3>Locally owned</h3>
+                  <p>Based around Medford and built for local homeowners, property managers, and small businesses.</p>
+                </div>
+              </div>
+              <div class="check-item">
+                <span class="check-icon">OK</span>
+                <div>
+                  <h3>Reliable and responsive</h3>
+                  <p>Quick communication, clear scheduling, and a quote process that keeps things simple.</p>
+                </div>
+              </div>
+              <div class="check-item">
+                <span class="check-icon">OK</span>
+                <div>
+                  <h3>High attention to detail</h3>
+                  <p>Edges, transitions, entryways, and high-visibility areas get the care that makes the final result feel complete.</p>
+                </div>
+              </div>
+              <div class="check-item">
+                <span class="check-icon">OK</span>
+                <div>
+                  <h3>Professional results</h3>
+                  <p>Clean equipment, clean lines, and the right approach for each surface help protect the property while improving curb appeal.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="results" class="results" aria-labelledby="results-title">
+        <div class="shell results-layout">
+          <p class="eyebrow">Results</p>
+          <h2 id="results-title">The kind of clean people notice from the curb.</h2>
+          <p class="section-copy">Pressure washing is one of the fastest ways to make a property feel cared for. Fresh concrete, brighter siding, cleaner entries, and renewed outdoor spaces all add up to a better first impression.</p>
+          <div class="result-strip">
+            <div class="result-tile">
+              <strong>01</strong>
+              <p>Walk the property and identify buildup, surface type, and priorities.</p>
+            </div>
+            <div class="result-tile">
+              <strong>02</strong>
+              <p>Choose the right pressure, technique, and cleaning path.</p>
+            </div>
+            <div class="result-tile">
+              <strong>03</strong>
+              <p>Rinse clean and check the areas that guests and customers see first.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="trust" aria-labelledby="trust-title">
+        <div class="shell">
+          <p class="eyebrow">Trust</p>
+          <h2 id="trust-title">Straightforward service. Strong first impressions.</h2>
+          <p class="section-copy">Customers call because something looks worn down. They recommend the company when the process is easy and the finished property looks cared for.</p>
+
+          <div class="testimonial-grid">
+            <figure class="quote">
+              <div class="stars" aria-label="Five star review">5 / 5</div>
+              <p>"The driveway and front walk looked years newer. The quote was simple, the timing was clear, and the result was exactly what we needed."</p>
+              <cite>Medford homeowner</cite>
+            </figure>
+            <figure class="quote">
+              <div class="stars" aria-label="Five star review">5 / 5</div>
+              <p>"Great communication from start to finish. They paid attention to the details around the entry and left everything looking sharp."</p>
+              <cite>Local property owner</cite>
+            </figure>
+            <figure class="quote">
+              <div class="stars" aria-label="Five star review">5 / 5</div>
+              <p>"Our storefront felt cleaner before customers even walked in. Professional, responsive, and easy to work with."</p>
+              <cite>Small business client</cite>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="area" aria-labelledby="area-title">
+        <div class="shell area-grid">
+          <div class="area-panel">
+            <p class="eyebrow">Service area</p>
+            <h2 id="area-title">Serving Medford and nearby Southern Oregon communities.</h2>
+            <p>Bigfoot Pro-Wash LLC provides residential and commercial pressure washing around Medford, Oregon, with local scheduling and straightforward quote requests for nearby properties.</p>
+            <div class="location-list" aria-label="Nearby service areas">
+              <span class="pill">Medford</span>
+              <span class="pill">Central Point</span>
+              <span class="pill">Phoenix</span>
+              <span class="pill">Talent</span>
+              <span class="pill">Jacksonville</span>
+              <span class="pill">White City</span>
+              <span class="pill">Rogue Valley</span>
+            </div>
+          </div>
+
+          <div id="faq" class="faq-list" aria-labelledby="faq-title">
+            <div>
+              <p class="eyebrow">FAQ</p>
+              <h2 id="faq-title">Quick answers before you book.</h2>
+            </div>
+            <details open>
+              <summary>How often should I pressure wash my home?</summary>
+              <p>Most homes benefit from exterior washing once a year, especially shaded areas, north-facing sides, and surfaces that collect pollen, dust, or mildew.</p>
+            </details>
+            <details>
+              <summary>Can pressure washing damage siding or wood?</summary>
+              <p>It can if the wrong pressure is used. Bigfoot Pro-Wash chooses the method based on the surface, so delicate areas get a gentler approach.</p>
+            </details>
+            <details>
+              <summary>Do I need to be home for the quote?</summary>
+              <p>Not always. Many quotes can start with photos, the property address, and a quick description of the areas you want cleaned.</p>
+            </details>
+            <details>
+              <summary>What surfaces can you clean?</summary>
+              <p>Common jobs include siding, concrete, driveways, patios, decks, walkways, storefronts, and small commercial exteriors.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section class="final-cta" aria-labelledby="final-title">
+        <div class="shell final-box">
+          <div>
+            <p class="eyebrow">Ready for a cleaner property?</p>
+            <h2 id="final-title">Get a free local pressure washing quote.</h2>
+            <p>Send a few details about the property and the areas you want cleaned. Bigfoot Pro-Wash will follow up with clear pricing and scheduling options.</p>
+          </div>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#contact">Request a Quote</a>
+            <a class="btn btn-secondary" href="tel:+15415550198">Call Now</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="contact" aria-labelledby="contact-title">
+        <div class="shell contact-grid">
+          <div>
+            <p class="eyebrow">Contact</p>
+            <h2 id="contact-title">Tell us what needs cleaning.</h2>
+            <p class="section-copy">Share the surface, the property type, and any problem areas. A clear request makes it easier to give you a fast, accurate quote.</p>
+
+            <div class="contact-card">
+              <div class="contact-method">
+                <strong>Phone</strong>
+                <a href="tel:+15415550198">(541) 555-0198</a>
+              </div>
+              <div class="contact-method">
+                <strong>Email</strong>
+                <a href="mailto:quotes@bigfootprowash.com">quotes@bigfootprowash.com</a>
+              </div>
+              <div class="contact-method">
+                <strong>Service base</strong>
+                <span>Medford, Oregon</span>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-card" action="#" method="post">
+            <div class="form-grid">
+              <div class="field">
+                <label for="name">Name</label>
+                <input id="name" name="name" type="text" autocomplete="name" placeholder="Your name" />
+              </div>
+              <div class="field">
+                <label for="phone">Phone</label>
+                <input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="(541) 555-0198" />
+              </div>
+              <div class="field">
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" />
+              </div>
+              <div class="field">
+                <label for="service">Service</label>
+                <select id="service" name="service">
+                  <option>House washing</option>
+                  <option>Driveway / concrete cleaning</option>
+                  <option>Patio / deck cleaning</option>
+                  <option>Commercial pressure washing</option>
+                  <option>Not sure yet</option>
+                </select>
+              </div>
+              <div class="field full">
+                <label for="message">Project details</label>
+                <textarea id="message" name="message" placeholder="Tell us what you want cleaned, your property location, and any problem areas."></textarea>
+              </div>
+              <div class="field full">
+                <button class="btn btn-primary" type="submit">Send Quote Request</button>
+                <p class="form-note">Placeholder form only. Connect it to your preferred form service or CRM before launch.</p>
+              </div>
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="shell footer-row">
+        <div class="footer-logo">
+          <img src="PRO-WASH 2.png" alt="" />
+          <span>Bigfoot Pro-Wash LLC</span>
+        </div>
+        <span>Pressure washing in Medford, Oregon and nearby communities.</span>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
